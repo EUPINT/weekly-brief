@@ -1,156 +1,156 @@
 week,country_code,cpv_division,cpv_division_name,open_tenders,previous_week
-2026-W52,AT,45,Construction work,42,48
-2026-W52,AT,71,"Architectural, construction, engineering and inspection services",12,39
+2026-W52,AT,45,Construction work,42,39
+2026-W52,AT,71,"Architectural, construction, engineering and inspection services",12,25
 2026-W52,AT,77,"Agricultural, forestry, horticultural, aquacultural and apicultural services",10,1
 2026-W52,AT,38,"Laboratory, optical and precision equipments (excl. glasses)",5,1
-2026-W52,AT,33,"Medical equipments, pharmaceuticals and personal care products",4,5
-2026-W52,AT,39,"Furniture (incl. office furniture), furnishings, domestic appliances (excl. lighting) and cleaning products",4,8
-2026-W52,AT,31,"Electrical machinery, apparatus, equipment and consumables; lighting",3,4
-2026-W52,AT,44,Construction structures and materials; auxiliary products to construction (except electric apparatus),3,2
-2026-W52,BE,45,Construction work,28,40
-2026-W52,BE,77,"Agricultural, forestry, horticultural, aquacultural and apicultural services",20,21
-2026-W52,BE,33,"Medical equipments, pharmaceuticals and personal care products",18,24
+2026-W52,AT,33,"Medical equipments, pharmaceuticals and personal care products",4,4
+2026-W52,AT,39,"Furniture (incl. office furniture), furnishings, domestic appliances (excl. lighting) and cleaning products",4,4
+2026-W52,AT,31,"Electrical machinery, apparatus, equipment and consumables; lighting",3,3
+2026-W52,AT,44,Construction structures and materials; auxiliary products to construction (except electric apparatus),3,1
+2026-W52,BE,45,Construction work,28,31
+2026-W52,BE,77,"Agricultural, forestry, horticultural, aquacultural and apicultural services",20,19
+2026-W52,BE,33,"Medical equipments, pharmaceuticals and personal care products",18,17
 2026-W52,BE,90,"Sewage, refuse, cleaning and environmental services",18,23
-2026-W52,BE,79,"Business services: law, marketing, consulting, recruitment, printing and security",17,27
-2026-W52,BE,71,"Architectural, construction, engineering and inspection services",11,24
-2026-W52,BE,34,Transport equipment and auxiliary products to transportation,10,10
-2026-W52,BE,48,Software package and information systems,10,8
-2026-W52,BG,45,Construction work,17,17
+2026-W52,BE,79,"Business services: law, marketing, consulting, recruitment, printing and security",17,23
+2026-W52,BE,71,"Architectural, construction, engineering and inspection services",11,15
+2026-W52,BE,34,Transport equipment and auxiliary products to transportation,10,9
+2026-W52,BE,48,Software package and information systems,10,7
+2026-W52,BG,45,Construction work,17,16
 2026-W52,BG,09,"Petroleum products, fuel, electricity and other sources of energy",13,10
 2026-W52,BG,30,"Office and computing machinery, equipment and supplies except furniture and software packages",13,9
-2026-W52,BG,33,"Medical equipments, pharmaceuticals and personal care products",12,35
+2026-W52,BG,33,"Medical equipments, pharmaceuticals and personal care products",12,32
 2026-W52,BG,15,"Food, beverages, tobacco and related products",11,12
-2026-W52,BG,50,Repair and maintenance services,10,19
+2026-W52,BG,50,Repair and maintenance services,10,17
 2026-W52,BG,39,"Furniture (incl. office furniture), furnishings, domestic appliances (excl. lighting) and cleaning products",8,6
-2026-W52,BG,71,"Architectural, construction, engineering and inspection services",8,17
+2026-W52,BG,71,"Architectural, construction, engineering and inspection services",8,16
 2026-W52,CY,18,"Clothing, footwear, luggage articles and accessories",1,1
 2026-W52,CY,24,Chemical products,1,0
 2026-W52,CY,31,"Electrical machinery, apparatus, equipment and consumables; lighting",1,0
 2026-W52,CY,33,"Medical equipments, pharmaceuticals and personal care products",1,2
 2026-W52,CY,72,"IT services: consulting, software development, Internet and support",1,4
 2026-W52,CY,79,"Business services: law, marketing, consulting, recruitment, printing and security",1,4
-2026-W52,CZ,45,Construction work,74,83
+2026-W52,CZ,45,Construction work,74,78
 2026-W52,CZ,33,"Medical equipments, pharmaceuticals and personal care products",70,73
-2026-W52,CZ,71,"Architectural, construction, engineering and inspection services",21,23
+2026-W52,CZ,71,"Architectural, construction, engineering and inspection services",21,21
 2026-W52,CZ,34,Transport equipment and auxiliary products to transportation,15,14
-2026-W52,CZ,72,"IT services: consulting, software development, Internet and support",14,26
+2026-W52,CZ,72,"IT services: consulting, software development, Internet and support",14,19
 2026-W52,CZ,48,Software package and information systems,13,16
 2026-W52,CZ,38,"Laboratory, optical and precision equipments (excl. glasses)",12,9
 2026-W52,CZ,18,"Clothing, footwear, luggage articles and accessories",9,0
-2026-W52,DE,45,Construction work,564,858
-2026-W52,DE,71,"Architectural, construction, engineering and inspection services",132,342
-2026-W52,DE,34,Transport equipment and auxiliary products to transportation,101,104
-2026-W52,DE,90,"Sewage, refuse, cleaning and environmental services",72,86
-2026-W52,DE,79,"Business services: law, marketing, consulting, recruitment, printing and security",46,76
-2026-W52,DE,48,Software package and information systems,33,42
-2026-W52,DE,60,Transport services (excl. Waste transport),32,25
-2026-W52,DE,33,"Medical equipments, pharmaceuticals and personal care products",30,61
-2026-W52,DK,90,"Sewage, refuse, cleaning and environmental services",9,17
+2026-W52,DE,45,Construction work,564,777
+2026-W52,DE,71,"Architectural, construction, engineering and inspection services",132,152
+2026-W52,DE,34,Transport equipment and auxiliary products to transportation,101,94
+2026-W52,DE,90,"Sewage, refuse, cleaning and environmental services",72,76
+2026-W52,DE,79,"Business services: law, marketing, consulting, recruitment, printing and security",46,64
+2026-W52,DE,48,Software package and information systems,33,32
+2026-W52,DE,60,Transport services (excl. Waste transport),32,22
+2026-W52,DE,33,"Medical equipments, pharmaceuticals and personal care products",30,58
+2026-W52,DK,90,"Sewage, refuse, cleaning and environmental services",9,11
 2026-W52,DK,33,"Medical equipments, pharmaceuticals and personal care products",5,15
-2026-W52,DK,38,"Laboratory, optical and precision equipments (excl. glasses)",4,2
+2026-W52,DK,38,"Laboratory, optical and precision equipments (excl. glasses)",4,1
 2026-W52,DK,79,"Business services: law, marketing, consulting, recruitment, printing and security",3,5
-2026-W52,DK,39,"Furniture (incl. office furniture), furnishings, domestic appliances (excl. lighting) and cleaning products",2,2
-2026-W52,DK,44,Construction structures and materials; auxiliary products to construction (except electric apparatus),2,4
-2026-W52,DK,45,Construction work,2,9
+2026-W52,DK,39,"Furniture (incl. office furniture), furnishings, domestic appliances (excl. lighting) and cleaning products",2,1
+2026-W52,DK,44,Construction structures and materials; auxiliary products to construction (except electric apparatus),2,2
+2026-W52,DK,45,Construction work,2,5
 2026-W52,DK,50,Repair and maintenance services,2,5
 2026-W52,EE,33,"Medical equipments, pharmaceuticals and personal care products",8,5
 2026-W52,EE,32,"Radio, television, communication, telecommunication and related equipment",3,1
-2026-W52,EE,34,Transport equipment and auxiliary products to transportation,3,1
+2026-W52,EE,34,Transport equipment and auxiliary products to transportation,3,0
 2026-W52,EE,38,"Laboratory, optical and precision equipments (excl. glasses)",3,3
 2026-W52,EE,48,Software package and information systems,3,5
-2026-W52,EE,50,Repair and maintenance services,3,1
+2026-W52,EE,50,Repair and maintenance services,3,0
 2026-W52,EE,71,"Architectural, construction, engineering and inspection services",3,0
 2026-W52,EE,72,"IT services: consulting, software development, Internet and support",3,7
-2026-W52,ES,71,"Architectural, construction, engineering and inspection services",58,64
-2026-W52,ES,79,"Business services: law, marketing, consulting, recruitment, printing and security",51,44
-2026-W52,ES,45,Construction work,46,30
-2026-W52,ES,50,Repair and maintenance services,46,67
-2026-W52,ES,72,"IT services: consulting, software development, Internet and support",45,47
-2026-W52,ES,34,Transport equipment and auxiliary products to transportation,43,32
+2026-W52,ES,71,"Architectural, construction, engineering and inspection services",58,61
+2026-W52,ES,79,"Business services: law, marketing, consulting, recruitment, printing and security",51,43
+2026-W52,ES,45,Construction work,46,29
+2026-W52,ES,50,Repair and maintenance services,46,66
+2026-W52,ES,72,"IT services: consulting, software development, Internet and support",45,45
+2026-W52,ES,34,Transport equipment and auxiliary products to transportation,43,29
 2026-W52,ES,90,"Sewage, refuse, cleaning and environmental services",39,47
-2026-W52,ES,33,"Medical equipments, pharmaceuticals and personal care products",36,43
-2026-W52,FI,71,"Architectural, construction, engineering and inspection services",17,19
-2026-W52,FI,45,Construction work,16,27
-2026-W52,FI,33,"Medical equipments, pharmaceuticals and personal care products",10,16
-2026-W52,FI,79,"Business services: law, marketing, consulting, recruitment, printing and security",10,17
-2026-W52,FI,72,"IT services: consulting, software development, Internet and support",7,13
-2026-W52,FI,90,"Sewage, refuse, cleaning and environmental services",7,14
+2026-W52,ES,33,"Medical equipments, pharmaceuticals and personal care products",36,41
+2026-W52,FI,71,"Architectural, construction, engineering and inspection services",17,12
+2026-W52,FI,45,Construction work,16,21
+2026-W52,FI,33,"Medical equipments, pharmaceuticals and personal care products",10,14
+2026-W52,FI,79,"Business services: law, marketing, consulting, recruitment, printing and security",10,16
+2026-W52,FI,72,"IT services: consulting, software development, Internet and support",7,6
+2026-W52,FI,90,"Sewage, refuse, cleaning and environmental services",7,13
 2026-W52,FI,48,Software package and information systems,5,2
-2026-W52,FI,50,Repair and maintenance services,5,5
-2026-W52,FR,71,"Architectural, construction, engineering and inspection services",130,170
-2026-W52,FR,45,Construction work,119,167
-2026-W52,FR,79,"Business services: law, marketing, consulting, recruitment, printing and security",86,109
-2026-W52,FR,90,"Sewage, refuse, cleaning and environmental services",68,105
-2026-W52,FR,50,Repair and maintenance services,65,74
-2026-W52,FR,34,Transport equipment and auxiliary products to transportation,30,51
-2026-W52,FR,72,"IT services: consulting, software development, Internet and support",29,42
-2026-W52,FR,77,"Agricultural, forestry, horticultural, aquacultural and apicultural services",29,39
+2026-W52,FI,50,Repair and maintenance services,5,4
+2026-W52,FR,71,"Architectural, construction, engineering and inspection services",130,135
+2026-W52,FR,45,Construction work,119,125
+2026-W52,FR,79,"Business services: law, marketing, consulting, recruitment, printing and security",86,99
+2026-W52,FR,90,"Sewage, refuse, cleaning and environmental services",68,100
+2026-W52,FR,50,Repair and maintenance services,65,68
+2026-W52,FR,34,Transport equipment and auxiliary products to transportation,30,46
+2026-W52,FR,72,"IT services: consulting, software development, Internet and support",29,30
+2026-W52,FR,77,"Agricultural, forestry, horticultural, aquacultural and apicultural services",29,33
 2026-W52,GR,33,"Medical equipments, pharmaceuticals and personal care products",27,24
 2026-W52,GR,90,"Sewage, refuse, cleaning and environmental services",13,12
-2026-W52,GR,60,Transport services (excl. Waste transport),10,2
+2026-W52,GR,60,Transport services (excl. Waste transport),10,1
 2026-W52,GR,09,"Petroleum products, fuel, electricity and other sources of energy",9,8
-2026-W52,GR,34,Transport equipment and auxiliary products to transportation,8,12
-2026-W52,GR,72,"IT services: consulting, software development, Internet and support",8,6
+2026-W52,GR,34,Transport equipment and auxiliary products to transportation,8,11
+2026-W52,GR,72,"IT services: consulting, software development, Internet and support",8,5
 2026-W52,GR,15,"Food, beverages, tobacco and related products",6,5
 2026-W52,GR,55,"Hotel, restaurant and retail trade services",5,2
-2026-W52,HR,45,Construction work,28,39
+2026-W52,HR,45,Construction work,28,38
 2026-W52,HR,33,"Medical equipments, pharmaceuticals and personal care products",16,21
 2026-W52,HR,39,"Furniture (incl. office furniture), furnishings, domestic appliances (excl. lighting) and cleaning products",15,16
 2026-W52,HR,71,"Architectural, construction, engineering and inspection services",14,12
 2026-W52,HR,34,Transport equipment and auxiliary products to transportation,11,17
-2026-W52,HR,50,Repair and maintenance services,9,15
-2026-W52,HR,09,"Petroleum products, fuel, electricity and other sources of energy",8,12
-2026-W52,HR,35,"Security, fire-fighting, police and defence equipment",8,6
+2026-W52,HR,50,Repair and maintenance services,9,13
+2026-W52,HR,09,"Petroleum products, fuel, electricity and other sources of energy",8,10
+2026-W52,HR,35,"Security, fire-fighting, police and defence equipment",8,5
 2026-W52,HU,45,Construction work,17,16
 2026-W52,HU,50,Repair and maintenance services,14,11
 2026-W52,HU,33,"Medical equipments, pharmaceuticals and personal care products",11,8
 2026-W52,HU,34,Transport equipment and auxiliary products to transportation,8,15
-2026-W52,HU,72,"IT services: consulting, software development, Internet and support",6,6
+2026-W52,HU,72,"IT services: consulting, software development, Internet and support",6,3
 2026-W52,HU,79,"Business services: law, marketing, consulting, recruitment, printing and security",6,4
 2026-W52,HU,30,"Office and computing machinery, equipment and supplies except furniture and software packages",5,2
-2026-W52,HU,32,"Radio, television, communication, telecommunication and related equipment",4,2
-2026-W52,IE,79,"Business services: law, marketing, consulting, recruitment, printing and security",12,16
-2026-W52,IE,45,Construction work,10,21
-2026-W52,IE,71,"Architectural, construction, engineering and inspection services",10,13
-2026-W52,IE,72,"IT services: consulting, software development, Internet and support",6,9
+2026-W52,HU,32,"Radio, television, communication, telecommunication and related equipment",4,0
+2026-W52,IE,79,"Business services: law, marketing, consulting, recruitment, printing and security",12,12
+2026-W52,IE,45,Construction work,10,17
+2026-W52,IE,71,"Architectural, construction, engineering and inspection services",10,12
+2026-W52,IE,72,"IT services: consulting, software development, Internet and support",6,6
 2026-W52,IE,38,"Laboratory, optical and precision equipments (excl. glasses)",3,2
-2026-W52,IE,80,Education and training services,3,6
+2026-W52,IE,80,Education and training services,3,4
 2026-W52,IE,39,"Furniture (incl. office furniture), furnishings, domestic appliances (excl. lighting) and cleaning products",2,1
-2026-W52,IE,55,"Hotel, restaurant and retail trade services",2,3
+2026-W52,IE,55,"Hotel, restaurant and retail trade services",2,2
 2026-W52,IS,33,"Medical equipments, pharmaceuticals and personal care products",2,5
 2026-W52,IS,34,Transport equipment and auxiliary products to transportation,2,1
-2026-W52,IS,45,Construction work,2,1
-2026-W52,IS,31,"Electrical machinery, apparatus, equipment and consumables; lighting",1,1
+2026-W52,IS,45,Construction work,2,0
+2026-W52,IS,31,"Electrical machinery, apparatus, equipment and consumables; lighting",1,0
 2026-W52,IS,44,Construction structures and materials; auxiliary products to construction (except electric apparatus),1,0
 2026-W52,IS,48,Software package and information systems,1,0
 2026-W52,IS,50,Repair and maintenance services,1,1
 2026-W52,IS,71,"Architectural, construction, engineering and inspection services",1,0
-2026-W52,IT,71,"Architectural, construction, engineering and inspection services",50,34
+2026-W52,IT,71,"Architectural, construction, engineering and inspection services",50,32
 2026-W52,IT,33,"Medical equipments, pharmaceuticals and personal care products",46,47
-2026-W52,IT,90,"Sewage, refuse, cleaning and environmental services",39,36
+2026-W52,IT,90,"Sewage, refuse, cleaning and environmental services",39,35
 2026-W52,IT,45,Construction work,36,26
-2026-W52,IT,79,"Business services: law, marketing, consulting, recruitment, printing and security",31,22
-2026-W52,IT,85,Health and social work services,31,37
+2026-W52,IT,79,"Business services: law, marketing, consulting, recruitment, printing and security",31,21
+2026-W52,IT,85,Health and social work services,31,35
 2026-W52,IT,34,Transport equipment and auxiliary products to transportation,26,14
-2026-W52,IT,66,Financial and insurance services,22,21
+2026-W52,IT,66,Financial and insurance services,22,20
 2026-W52,LT,33,"Medical equipments, pharmaceuticals and personal care products",35,27
-2026-W52,LT,71,"Architectural, construction, engineering and inspection services",19,20
-2026-W52,LT,72,"IT services: consulting, software development, Internet and support",16,9
-2026-W52,LT,45,Construction work,14,11
-2026-W52,LT,50,Repair and maintenance services,8,9
-2026-W52,LT,79,"Business services: law, marketing, consulting, recruitment, printing and security",8,6
+2026-W52,LT,71,"Architectural, construction, engineering and inspection services",19,15
+2026-W52,LT,72,"IT services: consulting, software development, Internet and support",16,8
+2026-W52,LT,45,Construction work,14,8
+2026-W52,LT,50,Repair and maintenance services,8,6
+2026-W52,LT,79,"Business services: law, marketing, consulting, recruitment, printing and security",8,3
 2026-W52,LT,32,"Radio, television, communication, telecommunication and related equipment",7,1
 2026-W52,LT,38,"Laboratory, optical and precision equipments (excl. glasses)",6,7
 2026-W52,LU,45,Construction work,17,22
 2026-W52,LU,80,Education and training services,3,0
 2026-W52,LU,75,"Administration, defence and social security services",2,0
 2026-W52,LU,79,"Business services: law, marketing, consulting, recruitment, printing and security",2,5
-2026-W52,LU,30,"Office and computing machinery, equipment and supplies except furniture and software packages",1,1
+2026-W52,LU,30,"Office and computing machinery, equipment and supplies except furniture and software packages",1,0
 2026-W52,LU,32,"Radio, television, communication, telecommunication and related equipment",1,0
 2026-W52,LU,38,"Laboratory, optical and precision equipments (excl. glasses)",1,2
 2026-W52,LU,39,"Furniture (incl. office furniture), furnishings, domestic appliances (excl. lighting) and cleaning products",1,1
-2026-W52,LV,45,Construction work,39,23
-2026-W52,LV,71,"Architectural, construction, engineering and inspection services",16,9
+2026-W52,LV,45,Construction work,39,22
+2026-W52,LV,71,"Architectural, construction, engineering and inspection services",16,8
 2026-W52,LV,33,"Medical equipments, pharmaceuticals and personal care products",14,8
 2026-W52,LV,31,"Electrical machinery, apparatus, equipment and consumables; lighting",6,1
 2026-W52,LV,90,"Sewage, refuse, cleaning and environmental services",6,9
@@ -162,40 +162,40 @@ week,country_code,cpv_division,cpv_division_name,open_tenders,previous_week
 2026-W52,MT,33,"Medical equipments, pharmaceuticals and personal care products",3,8
 2026-W52,MT,39,"Furniture (incl. office furniture), furnishings, domestic appliances (excl. lighting) and cleaning products",2,2
 2026-W52,MT,45,Construction work,2,3
-2026-W52,MT,66,Financial and insurance services,2,2
+2026-W52,MT,66,Financial and insurance services,2,1
 2026-W52,MT,44,Construction structures and materials; auxiliary products to construction (except electric apparatus),1,0
 2026-W52,MT,50,Repair and maintenance services,1,0
-2026-W52,NL,79,"Business services: law, marketing, consulting, recruitment, printing and security",25,30
-2026-W52,NL,90,"Sewage, refuse, cleaning and environmental services",14,23
+2026-W52,NL,79,"Business services: law, marketing, consulting, recruitment, printing and security",25,20
+2026-W52,NL,90,"Sewage, refuse, cleaning and environmental services",14,20
 2026-W52,NL,77,"Agricultural, forestry, horticultural, aquacultural and apicultural services",13,16
-2026-W52,NL,72,"IT services: consulting, software development, Internet and support",9,17
-2026-W52,NL,45,Construction work,8,31
-2026-W52,NL,48,Software package and information systems,8,7
+2026-W52,NL,72,"IT services: consulting, software development, Internet and support",9,15
+2026-W52,NL,45,Construction work,8,18
+2026-W52,NL,48,Software package and information systems,8,5
 2026-W52,NL,33,"Medical equipments, pharmaceuticals and personal care products",7,4
-2026-W52,NL,34,Transport equipment and auxiliary products to transportation,7,13
-2026-W52,NO,45,Construction work,12,27
-2026-W52,NO,79,"Business services: law, marketing, consulting, recruitment, printing and security",12,23
+2026-W52,NL,34,Transport equipment and auxiliary products to transportation,7,10
+2026-W52,NO,45,Construction work,12,22
+2026-W52,NO,79,"Business services: law, marketing, consulting, recruitment, printing and security",12,19
 2026-W52,NO,50,Repair and maintenance services,11,5
-2026-W52,NO,71,"Architectural, construction, engineering and inspection services",11,15
-2026-W52,NO,72,"IT services: consulting, software development, Internet and support",9,16
+2026-W52,NO,71,"Architectural, construction, engineering and inspection services",11,13
+2026-W52,NO,72,"IT services: consulting, software development, Internet and support",9,10
 2026-W52,NO,15,"Food, beverages, tobacco and related products",8,0
 2026-W52,NO,33,"Medical equipments, pharmaceuticals and personal care products",8,7
 2026-W52,NO,39,"Furniture (incl. office furniture), furnishings, domestic appliances (excl. lighting) and cleaning products",8,11
-2026-W52,PL,33,"Medical equipments, pharmaceuticals and personal care products",193,267
-2026-W52,PL,45,Construction work,140,164
-2026-W52,PL,90,"Sewage, refuse, cleaning and environmental services",84,100
-2026-W52,PL,50,Repair and maintenance services,45,62
-2026-W52,PL,71,"Architectural, construction, engineering and inspection services",37,62
-2026-W52,PL,72,"IT services: consulting, software development, Internet and support",36,42
-2026-W52,PL,34,Transport equipment and auxiliary products to transportation,34,55
-2026-W52,PL,09,"Petroleum products, fuel, electricity and other sources of energy",33,39
+2026-W52,PL,33,"Medical equipments, pharmaceuticals and personal care products",193,264
+2026-W52,PL,45,Construction work,140,157
+2026-W52,PL,90,"Sewage, refuse, cleaning and environmental services",84,97
+2026-W52,PL,50,Repair and maintenance services,45,58
+2026-W52,PL,71,"Architectural, construction, engineering and inspection services",37,58
+2026-W52,PL,72,"IT services: consulting, software development, Internet and support",36,39
+2026-W52,PL,34,Transport equipment and auxiliary products to transportation,34,51
+2026-W52,PL,09,"Petroleum products, fuel, electricity and other sources of energy",33,36
 2026-W52,PT,33,"Medical equipments, pharmaceuticals and personal care products",43,46
-2026-W52,PT,45,Construction work,12,12
-2026-W52,PT,72,"IT services: consulting, software development, Internet and support",11,14
+2026-W52,PT,45,Construction work,12,11
+2026-W52,PT,72,"IT services: consulting, software development, Internet and support",11,10
 2026-W52,PT,90,"Sewage, refuse, cleaning and environmental services",9,13
 2026-W52,PT,79,"Business services: law, marketing, consulting, recruitment, printing and security",7,7
-2026-W52,PT,48,Software package and information systems,6,13
-2026-W52,PT,66,Financial and insurance services,5,1
+2026-W52,PT,48,Software package and information systems,6,12
+2026-W52,PT,66,Financial and insurance services,5,0
 2026-W52,PT,31,"Electrical machinery, apparatus, equipment and consumables; lighting",4,1
 2026-W52,RO,45,Construction work,80,43
 2026-W52,RO,33,"Medical equipments, pharmaceuticals and personal care products",46,33
@@ -205,27 +205,27 @@ week,country_code,cpv_division,cpv_division_name,open_tenders,previous_week
 2026-W52,RO,90,"Sewage, refuse, cleaning and environmental services",16,10
 2026-W52,RO,34,Transport equipment and auxiliary products to transportation,15,12
 2026-W52,RO,15,"Food, beverages, tobacco and related products",14,8
-2026-W52,SE,71,"Architectural, construction, engineering and inspection services",50,45
-2026-W52,SE,45,Construction work,47,37
-2026-W52,SE,33,"Medical equipments, pharmaceuticals and personal care products",16,20
-2026-W52,SE,79,"Business services: law, marketing, consulting, recruitment, printing and security",16,12
-2026-W52,SE,34,Transport equipment and auxiliary products to transportation,12,9
+2026-W52,SE,71,"Architectural, construction, engineering and inspection services",50,38
+2026-W52,SE,45,Construction work,47,34
+2026-W52,SE,33,"Medical equipments, pharmaceuticals and personal care products",16,19
+2026-W52,SE,79,"Business services: law, marketing, consulting, recruitment, printing and security",16,11
+2026-W52,SE,34,Transport equipment and auxiliary products to transportation,12,8
 2026-W52,SE,90,"Sewage, refuse, cleaning and environmental services",12,14
-2026-W52,SE,48,Software package and information systems,11,6
-2026-W52,SE,72,"IT services: consulting, software development, Internet and support",11,18
+2026-W52,SE,48,Software package and information systems,11,5
+2026-W52,SE,72,"IT services: consulting, software development, Internet and support",11,12
 2026-W52,SI,33,"Medical equipments, pharmaceuticals and personal care products",16,15
-2026-W52,SI,45,Construction work,14,13
-2026-W52,SI,71,"Architectural, construction, engineering and inspection services",12,11
+2026-W52,SI,45,Construction work,14,11
+2026-W52,SI,71,"Architectural, construction, engineering and inspection services",12,9
 2026-W52,SI,72,"IT services: consulting, software development, Internet and support",10,8
-2026-W52,SI,34,Transport equipment and auxiliary products to transportation,5,7
-2026-W52,SI,09,"Petroleum products, fuel, electricity and other sources of energy",4,3
-2026-W52,SI,50,Repair and maintenance services,4,8
-2026-W52,SI,79,"Business services: law, marketing, consulting, recruitment, printing and security",4,6
+2026-W52,SI,34,Transport equipment and auxiliary products to transportation,5,6
+2026-W52,SI,09,"Petroleum products, fuel, electricity and other sources of energy",4,2
+2026-W52,SI,50,Repair and maintenance services,4,7
+2026-W52,SI,79,"Business services: law, marketing, consulting, recruitment, printing and security",4,5
 2026-W52,SK,45,Construction work,13,16
 2026-W52,SK,33,"Medical equipments, pharmaceuticals and personal care products",12,7
 2026-W52,SK,32,"Radio, television, communication, telecommunication and related equipment",5,1
 2026-W52,SK,71,"Architectural, construction, engineering and inspection services",4,4
 2026-W52,SK,34,Transport equipment and auxiliary products to transportation,3,0
-2026-W52,SK,38,"Laboratory, optical and precision equipments (excl. glasses)",3,2
-2026-W52,SK,72,"IT services: consulting, software development, Internet and support",3,6
-2026-W52,SK,09,"Petroleum products, fuel, electricity and other sources of energy",2,1
+2026-W52,SK,38,"Laboratory, optical and precision equipments (excl. glasses)",3,1
+2026-W52,SK,72,"IT services: consulting, software development, Internet and support",3,4
+2026-W52,SK,09,"Petroleum products, fuel, electricity and other sources of energy",2,0
