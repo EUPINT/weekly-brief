@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "EUPINT Weekly Brief: open public tenders in the EU/EEA"
+authors:
+  - name: "EUPINT (Zarex Bookkeepers)"
+doi: 10.5281/zenodo.25764034
+license: CC-BY-4.0
+url: "https://eupint.eu/insights/brief"
